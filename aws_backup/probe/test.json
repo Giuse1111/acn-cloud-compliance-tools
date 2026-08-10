@@ -1,0 +1,12 @@
+{
+  "config": {
+    "vault_name": "VaultTestMoon",
+    "job_time_window_hours": 48,
+    "auth_mode": "env",
+    "enable_debug": true,
+    "restore_resource_type_filter": "EC2"
+  }
+}
+
+
+  

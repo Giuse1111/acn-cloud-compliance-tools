@@ -1,0 +1,4 @@
+# Dipendenze per la probe
+git+https://repository.v2.moon-cloud.eu/dev/driver.git@v1.0.0  
+boto3
+
